@@ -70,3 +70,8 @@ merge 전 코드리뷰를 진행합니다. 코드리뷰 담당자는 1명이상,
 - 없음 또는 `#이슈번호`
 
 ```
+
+----
+# Coding Convention
+
+기본적으로 Google Java Style Guide를 원칙으로 합니다. Intellij에 Google Java Style Guide를 적용 시켜 사용합니다.
