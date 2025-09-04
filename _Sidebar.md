@@ -15,5 +15,6 @@
         </summary>
         <ul>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%A7%8D%E2%80%8D%E2%99%82%EF%B8%8F%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%84%9C%EC%B9%98-%EA%B3%84%ED%9A%8D"> 🧍‍♂️유저 리서치 계획 </a></li>
+            <li><a href="D"> 🧍‍♂️유저 리서치 : 설문조사 </a></li>
         </ul>
     </details>
