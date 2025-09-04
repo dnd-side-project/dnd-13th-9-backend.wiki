@@ -6,7 +6,7 @@
         <ul>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%94%A5-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%A0%9C%EC%95%88"> 🔥 프로젝트 아이디어 제안 </a></li>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%92%BB-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B6%84%EC%95%BC-%EC%84%A0%EC%A0%95"> 💻 프로젝트 분야 선정 </a></li>
-            <li><a href=""> 🪑 데스크 리서치 </a></li>
+            <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%AA%91-%EB%8D%B0%EC%8A%A4%ED%81%AC-%EB%A6%AC%EC%84%9C%EC%B9%98"> 🪑 데스크 리서치 </a></li>
         </ul>
     </details>
     <details>
