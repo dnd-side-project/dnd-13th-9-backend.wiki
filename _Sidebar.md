@@ -16,7 +16,7 @@
         <ul>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%A7%8D%E2%80%8D%E2%99%82%EF%B8%8F%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%84%9C%EC%B9%98-%EA%B3%84%ED%9A%8D"> 🧍‍♂️유저 리서치 계획 </a></li>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%E2%9C%85-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%84%9C%EC%B9%98-:-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC"> ✅ 유저 리서치 : 설문조사 </a></li>
-            <li><a href="D"> ✅ 유저 리서치 : 심층 인터뷰 </a></li>
+            <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%E2%9C%85-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%84%9C%EC%B9%98-:-%EC%8B%AC%EC%B8%B5-%EC%9D%B8%ED%84%B0%EB%B7%B0"> ✅ 유저 리서치 : 심층 인터뷰 </a></li>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%E2%9C%85-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%84%9C%EC%B9%98-:-%EC%B2%B4%ED%97%98---%EA%B4%80%EC%B0%B0-%EC%A1%B0%EC%82%AC"> ✅ 유저 리서치 : 체험 + 관찰 조사 </a></li>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%E2%9C%85-%EC%9C%A0%EC%A0%80-%EB%A6%AC%EC%84%9C%EC%B9%98-:-%EC%9C%A0%EC%A0%80%ED%85%8C%EC%8A%A4%ED%8A%B8---%EA%B4%80%EC%B0%B0-%EC%A1%B0%EC%82%AC"> ✅ 유저 리서치 : 유저테스트 + 관찰 조사 </a></li>
         </ul>
