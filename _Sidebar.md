@@ -62,6 +62,6 @@
             8️⃣ 주차 : 최종발표 (25.08.25 ~ 25.08.30)
         </summary>
         <ul>
-            <li><a href="📊 example"> 📊 example </a></li>
+            <li><a href="👑 최종발표"> 👑 최종발표 </a></li>
         </ul>
     </details>
