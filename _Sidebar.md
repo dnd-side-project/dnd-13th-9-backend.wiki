@@ -37,7 +37,7 @@
             5️⃣ 주차 : 회고 (25.08.04 ~ 25.08.10)
         </summary>
         <ul>
-            <li><a href="📊 ERD"> 📊 ERD </a></li>
+            <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%93%8A%20ERD"> 📊 ERD </a></li>
             <li><a href=""> 📁 기능 요구사항 정리 </a></li>
         </ul>
     </details>
