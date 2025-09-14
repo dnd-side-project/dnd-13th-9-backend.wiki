@@ -22,3 +22,13 @@
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%93%8C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%94%BC%EB%B4%87%ED%8C%85"> 📌 서비스 피봇팅 </a></li>
         </ul>
     </details>
+    <details>
+        <summary>
+            3️⃣-4️⃣ 주차 : 프로젝트 세팅 (25.07.21 ~ 25.08.3)
+        </summary>
+        <ul>
+            <li><a href=""> 🙌 이슈 생성 및 관리 룰 </a></li>
+            <li><a href=""> 🏰 프로젝트 아키텍처 </a></li>
+            <li><a href=""> 🦞 컨벤션 </a></li>
+        </ul>
+    </details>
