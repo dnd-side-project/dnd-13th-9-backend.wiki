@@ -32,3 +32,12 @@
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%A6%9E-%EC%BB%A8%EB%B2%A4%EC%85%98"> 🦞 컨벤션 </a></li>
         </ul>
     </details>
+    <details>
+        <summary>
+            5️⃣ 주차 : 회고 (25.08.04 ~ 25.08.10)
+        </summary>
+        <ul>
+            <li><a href="📊 ERD"> 📊 ERD </a></li>
+            <li><a href=""> 📁 기능 요구사항 정리 </a></li>
+        </ul>
+    </details>
