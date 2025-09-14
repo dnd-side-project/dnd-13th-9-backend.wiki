@@ -41,3 +41,27 @@
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%93%81-%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC"> 📁 기능 요구사항 정리 </a></li>
         </ul>
     </details>
+    <details>
+        <summary>
+            6️⃣ 주차 : 프로토타입 데모 (25.08.11 ~ 25.08.17)
+        </summary>
+        <ul>
+            <li><a href="📊 example"> 📊 example </a></li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            7️⃣ 주차 : 우선순위 조정 (25.08.18 ~ 25.08.24)
+        </summary>
+        <ul>
+            <li><a href="📊 example"> 📊 example </a></li>
+        </ul>
+    </details>
+    <details>
+        <summary>
+            8️⃣ 주차 : 최종발표 (25.08.25 ~ 25.08.30)
+        </summary>
+        <ul>
+            <li><a href="📊 example"> 📊 example </a></li>
+        </ul>
+    </details>
