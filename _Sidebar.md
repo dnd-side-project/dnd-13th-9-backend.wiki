@@ -51,10 +51,10 @@
     </details>
     <details>
         <summary>
-            7️⃣ 주차 : 우선순위 조정 (25.08.18 ~ 25.08.24)
+            7️⃣ 주차 : 요구사항 구현 (25.08.18 ~ 25.08.24)
         </summary>
         <ul>
-            <li><a href="📊 example"> 📊 example </a></li>
+            <li><a href="👩🏻‍💻 요구사항 구현"> 👩🏻‍💻 요구사항 구현 </a></li>
         </ul>
     </details>
     <details>
