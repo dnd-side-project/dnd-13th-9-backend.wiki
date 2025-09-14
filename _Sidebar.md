@@ -56,7 +56,7 @@
         <ul>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B5%AC%ED%98%84-%E2%80%90-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-&-%EB%A1%9C%EA%B7%B8%EC%9D%B8"> 👩🏻‍💻 요구사항 구현 ‐ 메인 화면 & 로그인 </a></li>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%93%83-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EA%B5%AC%ED%98%84-%E2%80%90-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8"> 📃 요구사항 구현 ‐ 체크리스트 </a></li>
-            <li><a href=""> 📃 요구사항 구현 </a></li>
+            <li><a href="📁 요구사항 구현 - 계획과 폴더"> 📁 요구사항 구현 - 계획과 폴더 </a></li>
             <li><a href=""> 📃 요구사항 구현 </a></li>
             <li><a href=""> 📃 요구사항 구현 </a></li>
         </ul>
