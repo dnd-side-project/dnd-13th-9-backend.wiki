@@ -29,6 +29,6 @@
         <ul>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%99%8C-%EC%9D%B4%EC%8A%88-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EA%B4%80%EB%A6%AC-%EB%A3%B0"> 🙌 이슈 생성 및 관리 룰 </a></li>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%8F%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98"> 🏰 프로젝트 아키텍처 </a></li>
-            <li><a href=""> 🦞 컨벤션 </a></li>
+            <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%A6%9E-%EC%BB%A8%EB%B2%A4%EC%85%98"> 🦞 컨벤션 </a></li>
         </ul>
     </details>
