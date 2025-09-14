@@ -38,6 +38,6 @@
         </summary>
         <ul>
             <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%93%8A%20ERD"> 📊 ERD </a></li>
-            <li><a href="📁 기능 요구사항 정리"> 📁 기능 요구사항 정리 </a></li>
+            <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%93%81-%EA%B8%B0%EB%8A%A5-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC"> 📁 기능 요구사항 정리 </a></li>
         </ul>
     </details>
