@@ -46,7 +46,7 @@
             6️⃣ 주차 : 프로토타입 데모 (25.08.11 ~ 25.08.17)
         </summary>
         <ul>
-            <li><a href="📊 example"> 📊 example </a></li>
+            <li><a href="🤖 프로토타입 데모"> 🤖 프로토타입 데모 </a></li>
         </ul>
     </details>
     <details>
