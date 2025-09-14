@@ -62,6 +62,6 @@
             8️⃣ 주차 : 최종발표 (25.08.25 ~ 25.08.30)
         </summary>
         <ul>
-            <li><a href="👑 최종발표"> 👑 최종발표 </a></li>
+            <li><a href="https://github.com/dnd-side-project/dnd-13th-9-backend/wiki/%F0%9F%91%91-%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C"> 👑 최종발표 </a></li>
         </ul>
     </details>
